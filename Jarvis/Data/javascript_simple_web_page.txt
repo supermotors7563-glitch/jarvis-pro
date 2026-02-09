@@ -1,0 +1,87 @@
+Here's a simple example of a JavaScript web page that includes HTML, CSS, and JavaScript code.
+
+**index.html**
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple JavaScript Web Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="heading">Welcome to my web page</h1>
+    <button id="button">Click me!</button>
+    <p id="paragraph">This is a paragraph of text.</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
+```
+
+**style.css**
+```css
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+#heading {
+    color: #00698f;
+}
+
+#button {
+    background-color: #4CAF50;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#button:hover {
+    background-color: #3e8e41;
+}
+
+#paragraph {
+    font-size: 18px;
+    margin-top: 20px;
+}
+```
+
+**script.js**
+```javascript
+// Get elements by id
+const heading = document.getElementById('heading');
+const button = document.getElementById('button');
+const paragraph = document.getElementById('paragraph');
+
+// Add event listener to button
+button.addEventListener('click', () => {
+    // Change heading text
+    heading.textContent = 'Button clicked!';
+
+    // Change paragraph text
+    paragraph.textContent = 'This is a new paragraph of text.';
+
+    // Change button text
+    button.textContent = 'Clicked!';
+});
+```
+
+This code creates a simple web page with a heading, button, and paragraph of text. When the button is clicked, the heading and paragraph text change, and the button text also changes.
+
+**How it works:**
+
+1. The HTML file creates the basic structure of the web page, including the heading, button, and paragraph elements.
+2. The CSS file styles the web page, adding colors, fonts, and layout.
+3. The JavaScript file uses the `document.getElementById` method to get references to the heading, button, and paragraph elements.
+4. The JavaScript file adds an event listener to the button element, which listens for a click event.
+5. When the button is clicked, the event listener function is called, which changes the text of the heading, paragraph, and button elements.
+
+**Example use cases:**
+
+* Create a simple web page with interactive elements, such as buttons and forms.
+* Use JavaScript to dynamically change the content of a web page based on user input or other events.
+* Create a web page with a responsive design that adapts to different screen sizes and devices.

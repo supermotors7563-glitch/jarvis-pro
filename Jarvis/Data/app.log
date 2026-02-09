@@ -1,0 +1,19 @@
+2026-02-09 12:02:54,137 - __main__ - INFO - ============================================================
+2026-02-09 12:02:54,138 - __main__ - INFO - JARVIS PRO - Starting Backend Server
+2026-02-09 12:02:54,138 - __main__ - INFO - ============================================================
+2026-02-09 12:02:54,138 - __main__ - INFO - Assistant Name: Jarvis
+2026-02-09 12:02:54,139 - __main__ - INFO - Username: Shahbaz Ansari
+2026-02-09 12:02:54,139 - __main__ - INFO - Data Directory: Data
+2026-02-09 12:02:54,139 - __main__ - INFO - Chat Log: Data\ChatLog.json
+2026-02-09 12:02:54,139 - __main__ - INFO - Backend initialization complete
+2026-02-09 12:02:54,140 - __main__ - INFO - ============================================================
+2026-02-09 12:02:54,141 - __main__ - INFO - Starting Flask server on http://0.0.0.0:5000
+2026-02-09 12:02:54,141 - __main__ - INFO - Press Ctrl+C to stop
+2026-02-09 12:02:54,452 - __main__ - INFO - User message: Tell me about your capabilities...
+2026-02-09 12:02:54,476 - __main__ - INFO - Processing with FirstLayerDMM...
+2026-02-09 12:02:54,929 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-02-09 12:02:54,965 - __main__ - INFO - Decisions: ['general Tell me about your capabilities']
+2026-02-09 12:02:54,966 - __main__ - INFO - Processing general chatbot query
+2026-02-09 12:02:55,149 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-02-09 12:02:55,152 - __main__ - INFO - Chatbot response generated
+2026-02-09 12:02:55,157 - __main__ - INFO - Response: An error occurred. Please try again....
